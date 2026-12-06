@@ -1,0 +1,23 @@
+variable "student_name" {
+  description = "Student name used in resource names and tags"
+  type        = string
+  default     = "sanad"
+}
+
+variable "location" {
+  description = "Azure region allowed for Azure for Students"
+  type        = string
+  default     = "germanywestcentral"
+}
+
+variable "docker_image" {
+  description = "Docker Hub image to run"
+  type        = string
+  default     = "sanadghewadi/project2-app:v1"
+}
+
+variable "dns_label" {
+  description = "DNS label for the public URL (must be unique in the region)"
+  type        = string
+  default     = "sanad-proj2-aci"
+}
